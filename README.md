@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0498-diagonal-traverse) |
 | [0643-maximum-average-subarray-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0695-max-area-of-island) |
+| [0705-design-hashset](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0496-next-greater-element-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0496-next-greater-element-i) |
+| [0705-design-hashset](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0705-design-hashset) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1002-find-common-characters](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1002-find-common-characters) |
 | [1122-relative-sort-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1122-relative-sort-array) |
@@ -440,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0328-odd-even-linked-list) |
 | [0382-linked-list-random-node](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0382-linked-list-random-node) |
 | [0445-add-two-numbers-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0445-add-two-numbers-ii) |
+| [0705-design-hashset](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1019-next-greater-node-in-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -786,6 +789,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0572-subtree-of-another-tree) |
+| [0705-design-hashset](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0705-design-hashset) |
 ## Backtracking
 |  |
 | ------- |
@@ -821,6 +825,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0173-binary-search-tree-iterator) |
 | [0303-range-sum-query-immutable](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0303-range-sum-query-immutable) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0705-design-hashset](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0705-design-hashset) |
 | [1352-product-of-the-last-k-numbers](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 ## Iterator
 |  |
