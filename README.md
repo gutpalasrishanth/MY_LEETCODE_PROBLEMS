@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0268-missing-number) |
 | [0365-water-and-jug-problem](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0365-water-and-jug-problem) |
 | [0367-valid-perfect-square](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0367-valid-perfect-square) |
+| [0382-linked-list-random-node](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0382-linked-list-random-node) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0445-add-two-numbers-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0328-odd-even-linked-list) |
+| [0382-linked-list-random-node](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0382-linked-list-random-node) |
 | [0445-add-two-numbers-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1019-next-greater-node-in-linked-list) |
@@ -861,4 +863,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0382-linked-list-random-node) |
+## Randomized
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
