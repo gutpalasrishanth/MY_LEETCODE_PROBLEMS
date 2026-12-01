@@ -314,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1768-merge-strings-alternately) |
 | [1903-largest-odd-number-in-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2109-adding-spaces-to-a-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2109-adding-spaces-to-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
