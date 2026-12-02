@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0075-sort-colors) |
@@ -635,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0198-house-robber) |
@@ -664,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0240-search-a-2d-matrix-ii) |
 ## Matrix
