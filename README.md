@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2206-divide-array-into-equal-pairs](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2206-divide-array-into-equal-pairs) |
 | [2293-min-max-game](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2293-min-max-game) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2319-check-if-matrix-is-x-matrix) |
+| [2381-shifting-letters-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2381-shifting-letters-ii) |
 | [2465-number-of-distinct-averages](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2465-number-of-distinct-averages) |
 | [2540-minimum-common-value](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2553-separate-the-digits-in-an-array) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2109-adding-spaces-to-a-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2109-adding-spaces-to-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
+| [2381-shifting-letters-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2381-shifting-letters-ii) |
 | [2785-sort-vowels-in-a-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2785-sort-vowels-in-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/3121-count-the-number-of-special-characters-ii) |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1732-find-the-highest-altitude) |
+| [2381-shifting-letters-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2381-shifting-letters-ii) |
 | [3903-smallest-stable-index-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/3904-smallest-stable-index-ii) |
 ## Recursion
