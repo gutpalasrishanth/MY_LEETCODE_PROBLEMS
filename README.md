@@ -314,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0022-generate-parentheses) |
+| [0038-count-and-say](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0038-count-and-say) |
 | [0079-word-search](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0079-word-search) |
 | [0168-excel-sheet-column-title](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0168-excel-sheet-column-title) |
 | [0257-binary-tree-paths](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0257-binary-tree-paths) |
