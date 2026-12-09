@@ -12,7 +12,6 @@ class Solution {
         }
         int ans=0;
         for(int i=0;i<h.length;i++){
-            System.out.println(pref[i]+"  "+suff[i]);
             ans=ans+Math.min(suff[i],pref[i])-h[i];
         }
         return ans;
