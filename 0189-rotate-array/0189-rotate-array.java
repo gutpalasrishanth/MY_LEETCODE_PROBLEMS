@@ -1,12 +1,35 @@
 class Solution {
     public void rotate(int[] nums, int k) {
-        int arr[]=new int[nums.length];
+        int i=0;
+        int j=nums.length-1;
         k=k%nums.length;
-        for(int i=0;i<arr.length;i++){
-            arr[(i+k)%nums.length]=nums[i];
+        if(k==0){
+            return;
         }
-        for(int i=0;i<arr.length;i++){
-            nums[i]=arr[i];
+        while(i<j){
+            int temp=nums[i];
+            nums[i]=nums[j];
+            nums[j]=temp;
+            i++;
+            j--;
+        }
+        i=0;
+        j=k-1;
+        while(i<j){
+            int temp=nums[i];
+            nums[i]=nums[j];
+            nums[j]=temp;
+            i++;
+            j--;
+        }
+        i=k;
+        j=nums.length-1;
+        while(i<j){
+            int temp=nums[i];
+            nums[i]=nums[j];
+            nums[j]=temp;
+            i++;
+            j--;
         }
     }
 }
