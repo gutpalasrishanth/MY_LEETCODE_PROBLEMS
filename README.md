@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0705-design-hashset](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0705-design-hashset) |
+| [0791-custom-sort-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1002-find-common-characters](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1002-find-common-characters) |
 | [1122-relative-sort-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1122-relative-sort-array) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0459-repeated-substring-pattern) |
 | [0567-permutation-in-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0678-valid-parenthesis-string) |
+| [0791-custom-sort-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0844-backspace-string-compare](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0856-score-of-parentheses) |
 | [0899-orderly-queue](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0899-orderly-queue) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0791-custom-sort-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0899-orderly-queue](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0899-orderly-queue) |
 | [0905-sort-array-by-parity](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0905-sort-array-by-parity) |
 | [0948-bag-of-tokens](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0948-bag-of-tokens) |
