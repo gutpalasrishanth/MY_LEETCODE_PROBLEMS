@@ -23,21 +23,22 @@ class Solution {
         }
         int l=height(root.left);
         int r=height(root.right);
+        max = Math.max(l+r,max);
         return Math.max(l,r)+1;
     }
-    void pre(TreeNode root){
-        if(root==null){
-            return;
-        }
-        int left=height(root.left);
-        int right=height(root.right);
-        int diam=left+right;
-        max = Math.max(max,diam);
-        pre(root.left);
-        pre(root.right);
-    }
+    // void pre(TreeNode root){
+    //     if(root==null){
+    //         return;
+    //     }
+    //     int left=height(root.left);
+    //     int right=height(root.right);
+    //     int diam=left+right;
+    //     max = Math.max(max,diam);
+    //     pre(root.left);
+    //     pre(root.right);
+    // }
     public int diameterOfBinaryTree(TreeNode root) {
-        pre(root);
+        int h=height(root);
         return max;
     }
 }
