@@ -22,7 +22,7 @@ public class Codec {
                 q.add(rt.left);
                 q.add(rt.right);
         }
-        System.out.println(sb);
+        //System.out.println(sb);
         return sb.toString();
     }
 
