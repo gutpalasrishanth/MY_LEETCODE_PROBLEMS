@@ -14,17 +14,22 @@
  * }
  */
 class Solution {
-    ArrayList<Integer> al=new ArrayList<>();
+    int kk;
+    int a;
     void ans(TreeNode root){
         if(root==null){
             return;
         }
         ans(root.left);
-        al.add(root.val);
+        kk--;
+        if(kk==0){
+            a=root.val;return;
+        }
         ans(root.right);
     }
     public int kthSmallest(TreeNode root, int k) {
+        this.kk=k;
         ans(root);
-        return al.get(k-1);
+        return a;
     }
 }
