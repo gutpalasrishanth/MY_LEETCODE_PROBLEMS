@@ -14,23 +14,16 @@
  * }
  */
 class Solution {
-    ArrayList<Integer> al=new ArrayList<>();
-    void ans(TreeNode root){
+    boolean ans(TreeNode root,long min,long max){
         if(root==null){
-            return;
+            return true;
         }
-        ans(root.left);
-        al.add(root.val);
-        ans(root.right);
+        if(root.val<=min|| root.val>=max){
+            return false;
+        }
+        return ans(root.left,min,root.val)&&ans(root.right,root.val,max);
     }
     public boolean isValidBST(TreeNode root) {
-        ans(root);
-        for (int i = 1; i < al.size(); i++) {
-            if (al.get(i)<=al.get(i-1)) {
-                return false;
-            }
-        }
-
-        return true;
+        return ans(root,Long.MIN_VALUE,Long.MAX_VALUE);
     }
 }
