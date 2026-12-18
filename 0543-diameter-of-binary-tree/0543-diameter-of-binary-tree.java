@@ -2,9 +2,7 @@
  * Definition for a binary tree node.
  * public class TreeNode {
  *     int val;
-Example 1:
-
-$0 *     TreeNode left;
+ *     TreeNode left;
  *     TreeNode right;
  *     TreeNode() {}
  *     TreeNode(int val) { this.val = val; }
@@ -17,28 +15,17 @@ $0 *     TreeNode left;
  */
 class Solution {
     int max=0;
-    int height(TreeNode root){
+    int pre(TreeNode root){
         if(root==null){
             return 0;
         }
-        int l=height(root.left);
-        int r=height(root.right);
-        max = Math.max(l+r,max);
+        int l=pre(root.left);
+        int r=pre(root.right);
+        max=Math.max(max,l+r);
         return Math.max(l,r)+1;
     }
-    // void pre(TreeNode root){
-    //     if(root==null){
-    //         return;
-    //     }
-    //     int left=height(root.left);
-    //     int right=height(root.right);
-    //     int diam=left+right;
-    //     max = Math.max(max,diam);
-    //     pre(root.left);
-    //     pre(root.right);
-    // }
     public int diameterOfBinaryTree(TreeNode root) {
-        int h=height(root);
+        int n=pre(root);
         return max;
     }
 }
