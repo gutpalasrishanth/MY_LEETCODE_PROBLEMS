@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0994-rotting-oranges) |
 | [1002-find-common-characters](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1004-max-consecutive-ones-iii) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1019-next-greater-node-in-linked-list](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1019-next-greater-node-in-linked-list) |
 | [1046-last-stone-weight](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1094-car-pooling) |
@@ -416,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0899-orderly-queue](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0899-orderly-queue) |
 | [0905-sort-array-by-parity](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0905-sort-array-by-parity) |
 | [0948-bag-of-tokens](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0948-bag-of-tokens) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1094-car-pooling](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1094-car-pooling) |
 | [1122-relative-sort-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1122-relative-sort-array) |
 | [1200-minimum-absolute-difference](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1200-minimum-absolute-difference) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0948-bag-of-tokens) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1328-break-a-palindrome](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1328-break-a-palindrome) |
 | [1710-maximum-units-on-a-truck](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1710-maximum-units-on-a-truck) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1877-minimize-maximum-pair-sum-in-array) |
