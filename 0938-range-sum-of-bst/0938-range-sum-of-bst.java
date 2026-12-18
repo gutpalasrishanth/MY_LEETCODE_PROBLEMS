@@ -14,19 +14,19 @@
  * }
  */
 class Solution {
-    int s=0;
-    void ans(TreeNode root, int low, int high){
+    int ans=0;
+    void pre(TreeNode root, int low, int high){
         if(root==null){
-            return ;
+            return;
         }
         if(root.val>=low && root.val<=high){
-            s+=root.val;
+            ans+=root.val;
         }
-        ans(root.right,low,high);
-        ans(root.left,low,high);
+        pre(root.left,low,high);
+        pre(root.right,low,high);
     }
     public int rangeSumBST(TreeNode root, int low, int high) {
-        ans(root,low,high);
-        return s;
+        pre(root,low,high);
+        return ans;
     }
 }
