@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0498-diagonal-traverse) |
+| [0561-array-partition](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0695-max-area-of-island) |
 | [0705-design-hashset](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0705-design-hashset) |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0561-array-partition](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0561-array-partition) |
 | [0791-custom-sort-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0791-custom-sort-string) |
 | [0899-orderly-queue](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0899-orderly-queue) |
 | [0905-sort-array-by-parity](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0905-sort-array-by-parity) |
@@ -432,12 +434,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0274-h-index) |
+| [0561-array-partition](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0561-array-partition) |
 | [1122-relative-sort-array](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1122-relative-sort-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Greedy
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0942-di-string-match) |
