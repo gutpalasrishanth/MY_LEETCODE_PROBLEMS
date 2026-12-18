@@ -22,8 +22,14 @@ class Solution {
         if(root.val>=low && root.val<=high){
             ans+=root.val;
         }
-        pre(root.left,low,high);
-        pre(root.right,low,high);
+        if (root.val < low){
+            pre(root.right, low, high);
+        }else if (root.val > high){
+            pre(root.left, low, high);
+        }else {
+            pre(root.left, low, high);
+            pre(root.right, low, high);
+        }
     }
     public int rangeSumBST(TreeNode root, int low, int high) {
         pre(root,low,high);
