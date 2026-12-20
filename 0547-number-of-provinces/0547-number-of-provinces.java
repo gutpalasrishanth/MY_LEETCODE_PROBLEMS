@@ -1,29 +1,33 @@
 class Solution {
-    void ddffss(ArrayList<ArrayList<Integer>> adj,int curr,boolean vis[]){
-        vis[curr]=true;
-        for(int i:adj.get(curr)){
-            if(vis[i]==false){
-                ddffss(adj,i,vis);
-            }
+    int[] parent;
+    int find(int x){
+        if(parent[x]!=x){
+            parent[x]=find(parent[x]);
         }
+        return parent[x];
+    }
+    boolean union(int x,int y){
+        int rx=find(x);
+        int ry=find(y);
+        if(rx!=ry){
+            parent[rx]=ry;
+            return true;
+        }
+        return false;
     }
     public int findCircleNum(int[][] conn) {
-        boolean vis[]=new boolean[conn.length];
-        ArrayList<ArrayList<Integer>> adj=new ArrayList<>();
+        parent=new int[conn.length];
         for(int i=0;i<conn.length;i++){
-            ArrayList<Integer> al=new ArrayList<>();
-            for(int j=0;j<conn[0].length;j++){
-                if(conn[i][j]==1 && i!=j){
-                    al.add(j);
-                }
-            }
-            adj.add(al);
+            parent[i]=i;
         }
-        int c=0;
+        int c=conn.length;
         for(int i=0;i<conn.length;i++){
-            if(vis[i]==false){
-                ddffss(adj,i,vis);
-                c++;
+            for(int j=0;j<conn[i].length;j++){
+                if(conn[i][j]==1){
+                    if(union(i,j)){
+                        c--;
+                    }
+                }
             }
         }
         return c;
