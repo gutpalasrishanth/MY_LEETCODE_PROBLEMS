@@ -610,6 +610,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0451-sort-characters-by-frequency) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0743-network-delay-time) |
 | [1046-last-stone-weight](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1094-car-pooling) |
 | [2974-minimum-number-game](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/2974-minimum-number-game) |
@@ -681,6 +682,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0684-redundant-connection](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0802-find-eventual-safe-states](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0802-find-eventual-safe-states) |
 | [0814-binary-tree-pruning](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0814-binary-tree-pruning) |
@@ -728,6 +730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0684-redundant-connection](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0802-find-eventual-safe-states](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0841-keys-and-rooms) |
@@ -1041,6 +1044,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1110,4 +1114,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0802-find-eventual-safe-states) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
