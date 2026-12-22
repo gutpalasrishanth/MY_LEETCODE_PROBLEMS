@@ -1,17 +1,19 @@
 class Solution {
-    static int house(int[] nums,int idx,int[] memo){
+    int dp[];
+    int ans(int nums[],int idx){
         if(idx>=nums.length){
             return 0;
         }
-        if(memo[idx]!=-1){
-            return memo[idx];
+        if(dp[idx]!=-1){
+            return dp[idx];
         }
-        memo[idx]=nums[idx]+Math.max(house(nums,idx+2,memo),house(nums,idx+3,memo));
-        return memo[idx];
+        int pick=nums[idx]+ans(nums,idx+2);
+        int n_pick=ans(nums,idx+1);
+        return dp[idx]=Math.max(pick,n_pick);
     }
     public int rob(int[] nums) {
-        int[] memo=new int[nums.length];
-        Arrays.fill(memo,-1);
-        return Math.max(house(nums,0,memo),house(nums,1,memo));
+        dp=new int[nums.length];
+        Arrays.fill(dp,-1);
+        return ans(nums,0);
     }
 }
