@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0498-diagonal-traverse) |
 | [0561-array-partition](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0561-array-partition) |
@@ -776,6 +777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0198-house-robber) |
+| [0494-target-sum](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0494-target-sum) |
 | [0678-valid-parenthesis-string](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0678-valid-parenthesis-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -970,6 +972,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0494-target-sum) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1219-path-with-maximum-gold](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/1219-path-with-maximum-gold) |
 ## Binary Search Tree
@@ -1131,4 +1134,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/gutpalasrishanth/MY_LEETCODE_PROBLEMS/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
